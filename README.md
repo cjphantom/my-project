@@ -13,7 +13,7 @@ npm install -g json-server
 
 2.  Then, I started the backend server by running:
 
-json-server --watch db.json --port 3001
+json-server --watch db.json --port 3000
 
 This allowed me to have a mock API running at http://localhost:3001/todos to store my tasks.
 
